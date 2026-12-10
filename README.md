@@ -15,7 +15,7 @@
   <img width="49%" src="https://YOUR-STATS-INSTANCE.vercel.app/api/top-langs/?username=madhu967&layout=compact&bg_color=0A101F&border_color=1E293B&title_color=22D3EE&text_color=E2E8F0&border_radius=8" alt="Top Languages" />
 </p>
 
-<!-- Uncomment after the Generate Contribution Snake workflow runs green (creates the output branch)
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/madhu967/madhu967/output/github-contribution-grid-snake-dark.svg" />
@@ -23,7 +23,7 @@
     <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/madhu967/madhu967/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </p>
--->
+
 
 <p align="center">
   <a href="https://portfolio-ashen-rho-52.vercel.app/">
