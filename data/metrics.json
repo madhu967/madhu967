@@ -1,0 +1,32 @@
+{
+  "dark": {
+    "dot_count": 12513,
+    "ink_coverage": 0.1227,
+    "fg_ink_coverage": 0.2396,
+    "intro_evenness": 0.0701,
+    "drift_straight_boundary": 0.0159,
+    "ot_mean_step_px": [
+      48.73,
+      27.26,
+      32.39,
+      32.32
+    ],
+    "svg_bytes": 762773,
+    "svg_kb": 744.9
+  },
+  "light": {
+    "dot_count": 34821,
+    "ink_coverage": 0.3414,
+    "fg_ink_coverage": 0.3414,
+    "intro_evenness": 0.0617,
+    "drift_straight_boundary": 0.0,
+    "ot_mean_step_px": [
+      76.58,
+      27.26,
+      32.39,
+      76.15
+    ],
+    "svg_bytes": 1400496,
+    "svg_kb": 1367.7
+  }
+}
