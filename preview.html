@@ -12,8 +12,6 @@
       --text: #e6edf3;
       --muted: #8b949e;
       --accent: #22D3EE;
-      --purple: #A78BFA;
-      --green: #10B981;
       --code-bg: #161b22;
     }
     body.light {
@@ -24,8 +22,6 @@
       --text: #1f2328;
       --muted: #656d76;
       --accent: #0891B2;
-      --purple: #7C3AED;
-      --green: #059669;
       --code-bg: #eff1f3;
     }
     body {
@@ -70,7 +66,6 @@
       align-items: center;
       gap: 8px;
     }
-    .toggle-btn:hover { opacity: 0.9; }
     .readme-wrap {
       width: 100%;
       max-width: 920px;
@@ -81,19 +76,20 @@
       box-sizing: border-box;
       display: flex;
       flex-direction: column;
-      gap: 20px;
+      gap: 18px;
     }
     .banner { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .center { text-align: center; }
     .badges { text-align: center; line-height: 2; }
     .badges img { vertical-align: middle; }
     hr { border: 0; border-top: 1px solid var(--border); margin: 4px 0; }
     h2 {
-      margin: 0 0 8px;
+      margin: 0 0 10px;
       font-size: 20px;
       padding-bottom: 6px;
       border-bottom: 1px solid var(--border);
     }
-    h3 { margin: 12px 0 4px; font-size: 16px; }
+    h3 { margin: 14px 0 6px; font-size: 16px; }
     .meta { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
     ul { margin: 6px 0 12px; padding-left: 20px; line-height: 1.6; }
     li { margin-bottom: 4px; }
@@ -114,12 +110,10 @@
       vertical-align: top;
     }
     th { background: var(--card); }
-    .row { display: flex; justify-content: space-between; gap: 2%; }
-    .half { width: 49%; }
-    .full { width: 100%; }
+    .analytics-row img { margin: 4px; vertical-align: middle; }
     .placeholder {
       border-radius: 8px;
-      padding: 20px 16px;
+      padding: 18px 16px;
       background: var(--card);
       border: 1px dashed var(--accent);
       color: var(--muted);
@@ -127,9 +121,11 @@
       font-size: 13px;
       text-align: center;
       box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
     }
-    .snake-grid { display: flex; flex-direction: column; align-items: center; gap: 8px; }
-    .footer-note { text-align: center; font-size: 13px; color: var(--muted); }
   </style>
 </head>
 <body>
@@ -161,14 +157,11 @@
       </a>
     </div>
 
-    <!-- 3. Streak Card (Total Contributions, Current Streak, Longest Streak) -->
-    <img id="streak-img" class="full" src="https://streak-stats.demolab.com/?user=madhu967&background=0A101F&border=1E293B&stroke=1E293B&ring=22D3EE&fire=10B981&currStreakNum=A78BFA&sideNums=E2E8F0&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=94A3B8&border_radius=8" alt="GitHub Streak" />
-
     <hr />
 
-    <!-- 4. About Me -->
+    <!-- 3. About Me -->
     <section>
-      <h2>About Me</h2>
+      <h2>👨‍💻 About Me</h2>
       <p><strong>Madhu Venkat Ijji</strong> — Full Stack Developer &amp; Aspiring AI Engineer from <strong>Vijayawada, Andhra Pradesh, India</strong>.</p>
       <ul>
         <li><strong>Education:</strong> B.Tech in Computer Science and Engineering — <em>Vishnu Institute of Technology, Bhimavaram</em> (<code>Aug 2023 – May 2027</code> · <strong>CGPA: 9.21/10</strong>)</li>
@@ -181,14 +174,25 @@
         </li>
         <li><strong>Certifications:</strong> MERN Stack Development Certification (Vishnu Institute of Technology) · Frontend Development Internship Certificate (IISPPR)</li>
       </ul>
-      <p><strong>Tech Stack:</strong> <code>Java</code> · <code>JavaScript</code> · <code>TypeScript</code> · <code>Python</code> · <code>React.js</code> · <code>Next.js</code> · <code>Tailwind CSS</code> · <code>Node.js</code> · <code>Express.js</code> · <code>FastAPI</code> · <code>REST APIs</code> · <code>JWT</code> · <code>MongoDB</code> · <code>PostgreSQL</code> · <code>MySQL</code> · <code>Firebase</code> · <code>Gemini API</code> · <code>LangChain</code> · <code>Vercel</code> · <code>Render</code> · <code>Cloudinary</code> · <code>Git</code></p>
+    </section>
+
+    <hr />
+
+    <!-- 4. Tech Stack & Tools (Separate Section) -->
+    <section>
+      <h2>🛠️ Tech Stack &amp; Tools</h2>
+      <div class="center">
+        <a href="https://skillicons.dev" target="_blank">
+          <img id="skills-img" src="https://skillicons.dev/icons?i=js,java,ts,python,html,css,react,nextjs,tailwindcss,bootstrap,nodejs,express,fastapi,mongodb,postgresql,mysql,firebase,cloudinary,imagekit,git,github,postman,vscode,pandas,numpy,matplotlib,seaborn,langchain&perline=9&theme=dark" alt="Ijji Madhu's Skills" />
+        </a>
+      </div>
     </section>
 
     <hr />
 
     <!-- 5. Internship Experience -->
     <section>
-      <h2>Internship Experience</h2>
+      <h2>💼 Internship Experience</h2>
       <h3>Full Stack Developer (MERN Stack) Intern — <em>Yubhian Technologies</em></h3>
       <div class="meta"><code>Remote</code> · <code>Dec 2025 – June 2026</code></div>
       <ul>
@@ -210,7 +214,7 @@
 
     <!-- 6. Featured Projects -->
     <section>
-      <h2>Featured Projects</h2>
+      <h2>🚀 Featured Projects</h2>
       <table>
         <thead>
           <tr>
@@ -239,20 +243,26 @@
 
     <hr />
 
-    <!-- 7. Stats Cards + Contribution Snake -->
+    <!-- 7. GitHub Analytics -->
     <section>
-      <h2>GitHub Analytics &amp; Activity</h2>
-      <div class="row" style="margin-bottom: 16px;">
-        <div class="placeholder half">
-          <strong style="color:var(--accent)">GitHub Stats Card (49%)</strong><br/><br/>
-          Renders live once you deploy your self-hosted<br/><code>github-readme-stats</code> URL on Vercel
-        </div>
-        <div class="placeholder half">
-          <strong style="color:var(--accent)">Top Languages Card (49%)</strong><br/><br/>
-          Renders live once you deploy your self-hosted<br/><code>github-readme-stats</code> URL on Vercel
-        </div>
+      <h2>📊 GitHub Analytics</h2>
+      <div class="center analytics-row">
+        <img src="https://github-readme-stats.vercel.app/api?username=madhu967&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" height="190" alt="GitHub Stats" />
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=madhu967&theme=radical&hide_border=true&background=0d1117" height="190" alt="GitHub Streak" />
+        <br/>
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhu967&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" alt="Top Languages" />
       </div>
-      <div class="placeholder full snake-grid">
+
+      <h3>📈 Advanced Analytics &amp; Contribution Graphs</h3>
+      <div class="center" style="margin-bottom: 14px;">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=madhu967&theme=radical" alt="Contribution Line Graph" width="80%" />
+      </div>
+      <div class="center analytics-row" style="margin-bottom: 16px;">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=madhu967&theme=radical" alt="Language Pie Chart" width="35%" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=madhu967&theme=radical" alt="Commit Pie Chart" width="35%" />
+      </div>
+
+      <div class="placeholder">
         <strong style="color:var(--accent)">Contribution Snake Preview (<span id="snake-mode-lbl">Dark</span> Palette)</strong>
         <svg viewBox="0 0 640 96" width="100%" height="96" xmlns="http://www.w3.org/2000/svg">
           <g id="snake-cells"></g>
@@ -264,10 +274,10 @@
     <hr />
 
     <!-- 8. Final Footer -->
-    <div class="footer-note">
-      Vijayawada, Andhra Pradesh, India · <a href="mailto:ijjimadhu@gmail.com">ijjimadhu@gmail.com</a>
+    <div class="center">
+      <h3 style="margin-bottom: 8px;">Let's Connect and Build Something Amazing!</h3>
+      <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" alt="Footer" />
     </div>
-    <img class="full" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A101F,50:0891B2,100:7C3AED&height=110&section=footer" alt="Footer" />
   </div>
 
   <script>
@@ -308,6 +318,9 @@
       isDark = !isDark;
       document.body.classList.toggle("light", !isDark);
       document.getElementById("banner-img").src = isDark ? "assets/dark.svg" : "assets/light.svg";
+      document.getElementById("skills-img").src =
+        "https://skillicons.dev/icons?i=js,java,ts,python,html,css,react,nextjs,tailwindcss,bootstrap,nodejs,express,fastapi,mongodb,postgresql,mysql,firebase,cloudinary,imagekit,git,github,postman,vscode,pandas,numpy,matplotlib,seaborn,langchain&perline=9&theme=" +
+        (isDark ? "dark" : "light");
       document.getElementById("theme-icon").textContent = isDark ? "☀️" : "🌙";
       document.getElementById("theme-label").textContent = isDark ? "Switch to Light Mode" : "Switch to Dark Mode";
       document.getElementById("snake-mode-lbl").textContent = isDark ? "Dark" : "Light";

@@ -22,14 +22,9 @@
   </a>
 </p>
 
-<!-- 3. Total Contributions, Current Streak & Longest Streak -->
-<p align="center">
-  <img width="100%" src="https://streak-stats.demolab.com/?user=madhu967&background=0A101F&border=1E293B&stroke=1E293B&ring=22D3EE&fire=10B981&currStreakNum=A78BFA&sideNums=E2E8F0&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=94A3B8&border_radius=8" alt="GitHub Streak" />
-</p>
-
 ---
 
-## About Me
+## 👨‍💻 About Me
 
 **Madhu Venkat Ijji** — Full Stack Developer & Aspiring AI Engineer from **Vijayawada, Andhra Pradesh, India**.
 
@@ -40,12 +35,19 @@
   - **Student Ambassador – Web Development** *(July 2025)* — Delivered workshops on React.js, Next.js, and TypeScript to **50+ students** at LetsUpgrade.
 - **Certifications:** MERN Stack Development Certification (Vishnu Institute of Technology) · Frontend Development Internship Certificate (IISPPR)
 
-**Tech Stack:**
-`Java` · `JavaScript` · `TypeScript` · `Python` · `React.js` · `Next.js` · `Tailwind CSS` · `Node.js` · `Express.js` · `FastAPI` · `REST APIs` · `JWT` · `MongoDB` · `PostgreSQL` · `MySQL` · `Firebase` · `Gemini API` · `LangChain` · `Vercel` · `Render` · `Cloudinary` · `Git`
-
 ---
 
-## Internship Experience
+## 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,java,ts,python,html,css,react,nextjs,tailwindcss,bootstrap,nodejs,express,fastapi,mongodb,postgresql,mysql,firebase,cloudinary,imagekit,git,github,postman,vscode,pandas,numpy,matplotlib,seaborn,langchain&perline=9&theme=dark" alt="Ijji Madhu's Skills" />
+  </a>
+</p>
+
+<br/>
+
+## 💼 Internship Experience
 
 ### Full Stack Developer (MERN Stack) Intern — *Yubhian Technologies*
 `Remote` · `Dec 2025 – June 2026`
@@ -61,21 +63,27 @@
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 | Project | Stack | Highlights | Links |
 | :--- | :--- | :--- | :--- |
 | **SmartCity – AI-Powered Civic Management System** *(2026)* | `React.js`, `Node.js`, `Express.js`, `MongoDB`, `Gemini API` | MERN app for reporting and tracking civic issues using images and geolocation; integrates Gemini AI for image analysis and duplicate detection with role-based dashboards and worker assignment. | [GitHub](https://github.com/madhu967/SmartCity-Civic-Intelligence-Platform) · [Live Demo](https://smart-city-civic-intelligence-platf-kohl.vercel.app) |
 | **Hospital Booking Platform (Prescripto)** *(2025)* | `React.js`, `Node.js`, `Express.js`, `MongoDB`, `Cloudinary`, `Stripe` | Full-stack appointment scheduling platform with role-based access control, Stripe payments, Cloudinary image management, and concurrent booking conflict protection. | [GitHub](https://github.com/madhu967/Prescripto) · [Live Demo](https://prescripto-eight-alpha.vercel.app/) |
 
----
+<br/>
 
-## GitHub Analytics & Activity
+## 📊 GitHub Analytics
 
-<p align="center">
-  <img width="49%" src="https://YOUR-STATS-INSTANCE.vercel.app/api?username=madhu967&show_icons=true&hide_rank=true&bg_color=0A101F&border_color=1E293B&title_color=22D3EE&icon_color=10B981&text_color=E2E8F0&ring_color=A78BFA&border_radius=8" alt="GitHub Stats" />
-  <img width="49%" src="https://YOUR-STATS-INSTANCE.vercel.app/api/top-langs/?username=madhu967&layout=compact&bg_color=0A101F&border_color=1E293B&title_color=22D3EE&text_color=E2E8F0&border_radius=8" alt="Top Languages" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=madhu967&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" height="190" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=madhu967&theme=radical&hide_border=true&background=0d1117" height="190" alt="GitHub Streak" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhu967&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+</div>
+
+
+
+
 
 <!-- Uncomment after the Generate Contribution Snake workflow runs green (creates the output branch)
 <p align="center">
@@ -89,9 +97,7 @@
 
 ---
 
-<p align="center">
-  <sub>Vijayawada, Andhra Pradesh, India · <a href="mailto:ijjimadhu@gmail.com">ijjimadhu@gmail.com</a></sub>
-</p>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A101F,50:0891B2,100:7C3AED&height=110&section=footer" width="100%" alt="Footer" />
-</p>
+<div align="center">
+  <h3>Let's Connect and Build Something Amazing!</h3>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="Footer" />
+</div>
