@@ -1,96 +1,36 @@
-<!-- 
-  Portfolio-Style GitHub Profile README 
--->
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi%20there,%20I'm%20Ijji%20Madhu%20Venkat!&fontSize=50&fontAlignY=38&desc=Full%20Stack%20Developer%20(MERN)%20%7C%20UI/UX%20Enthusiast&descAlignY=55&descAlign=62" />
-  
-  <p align="center">
-    <a href="https://portfolio-ashen-rho-52.vercel.app/">
-      <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="mailto:ijjimadhu@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://www.linkedin.com/in/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-  </p>
-
-  <img src="https://komarev.com/ghpvc/?username=madhu967&label=Profile%20Views&color=blue&style=flat-square" alt="Profile Views" />
-</div>
-
-<br/>
-
-## 👨‍💻 About Me
-
-🔭 <b>I’m currently working on:</b> Architecting scalable, responsive MERN Stack applications.<br/>
-🌱 <b>I’m currently learning:</b> Advanced System Design and Cloud Infrastructure.<br/>
-👯 <b>I’m looking to collaborate on:</b> Open-source projects and impactful SaaS products.<br/>
-🤔 <b>I’m looking for help with:</b> Deep-diving into intricate Web3 and AI integrations.<br/>
-💬 <b>Ask me about:</b> React.js, Node.js, MongoDB, REST APIs, and Frontend Architecture.<br/>
-📫 <b>How to reach me:</b> <a href="mailto:ijjimadhu@gmail.com">ijjimadhu@gmail.com</a><br/>
-⚡ <b>Fun fact:</b> I love optimizing code performance just as much as designing beautiful user interfaces!
-
-<br/>
-
-## 🛠️ Tech Stack & Tools
-
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,java,ts,python,html,css,react,nextjs,tailwindcss,bootstrap,nodejs,express,fastapi,mongodb,postgresql,mysql,firebase,cloudinary,imagekit,git,github,postman,vscode,pandas,numpy,matplotlib,seaborn,langchain&perline=9&theme=dark" alt="Ijji Madhu's Skills" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/light.svg" />
+    <img alt="Ijji Madhu Venkat — profile.sh --live" src="assets/dark.svg" width="100%" />
+  </picture>
 </p>
 
-<br/>
+<p align="center">
+  <img width="100%" src="https://streak-stats.demolab.com/?user=madhu967&background=0A101F&border=1E293B&stroke=1E293B&ring=22D3EE&fire=10B981&currStreakNum=A78BFA&sideNums=E2E8F0&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=94A3B8&border_radius=8" alt="GitHub Streak" />
+</p>
 
-## 🚀 Featured Experience & Projects
+<p align="center">
+  <img width="49%" src="https://YOUR-STATS-INSTANCE.vercel.app/api?username=madhu967&show_icons=true&hide_rank=true&bg_color=0A101F&border_color=1E293B&title_color=22D3EE&icon_color=10B981&text_color=E2E8F0&ring_color=A78BFA&border_radius=8" alt="GitHub Stats" />
+  <img width="49%" src="https://YOUR-STATS-INSTANCE.vercel.app/api/top-langs/?username=madhu967&layout=compact&bg_color=0A101F&border_color=1E293B&title_color=22D3EE&text_color=E2E8F0&border_radius=8" alt="Top Languages" />
+</p>
 
-### 💼 Work Experience
-*   **Full Stack Developer Intern @ Yubhian Technologies** 
-    *   *Engineered MERN applications with JWT auth, reducing API latency by 20%. Accelerated frontend load times by 30% using React lazy loading.*
-*   **Frontend Developer Intern @ Int. Institute of SDGs and Public Policy Research**
-    *   *Architected responsive modular UI components with React & Tailwind. Reduced production bug volume by 15% during Agile sprints.*
+<!-- Uncomment after the Generate Contribution Snake workflow runs green (creates the output branch)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/madhu967/madhu967/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/madhu967/madhu967/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/madhu967/madhu967/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+-->
 
-### 🛠️ Top Projects
-| Project | Tech Stack | Highlights |
-| :--- | :--- | :--- |
-| **[AI-Powered Civic Management](#)** | `React.js`, `Node.js`, `MongoDB`, `Gemini AI` | Automated ticket deduplication with Gemini AI by 30%. Built full CI/CD pipelines. |
-| **[Hospital Booking Platform](#)** | `React.js`, `Node.js`, `Stripe`, `Cloudinary` | Handled 50+ concurrent bookings safely with MongoDB locks. 75% Jest coverage. |
-
-<br/>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=madhu967&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" height="190" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=madhu967&theme=radical&hide_border=true&background=0d1117" height="190" alt="GitHub Streak" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhu967&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</div>
-
-<br/>
-
-### 📈 Advanced Analytics & Contribution Graphs
-
-<div align="center">
-  <!-- Line Graph Fallback (Dotted graph API is currently down globally) -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=madhu967&theme=radical" alt="Contribution Line Graph" width="80%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <!-- Pie Charts: Languages & Commits -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=madhu967&theme=radical" alt="Language Pie Chart" width="35%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=madhu967&theme=radical" alt="Commit Pie Chart" width="35%" />
-</div>
-
-<br/>
-
----
-
-<div align="center">
-  <h3>Let's Connect and Build Something Amazing!</h3>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="Footer" />
-</div>
+<p align="center">
+  <a href="https://portfolio-ashen-rho-52.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio" />
+  </a>&nbsp;&nbsp;<a href="mailto:ijjimadhu@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Gmail" />
+  </a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
+    <img src="https://img.shields.io/badge/LinkedIn-0A101F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzIyRDNFRSI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn" />
+  </a>
+</p>
