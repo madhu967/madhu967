@@ -2,90 +2,280 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>madhu967 — Profile Preview (Phases 1–3)</title>
+  <title>madhu967 — Complete GitHub Profile Preview</title>
   <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #0d1117;
+      --card: #0A101F;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #22D3EE;
+      --purple: #A78BFA;
+      --green: #10B981;
+      --code-bg: #161b22;
+    }
+    body.light {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --card: #F8FAFC;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #656d76;
+      --accent: #0891B2;
+      --purple: #7C3AED;
+      --green: #059669;
+      --code-bg: #eff1f3;
+    }
     body {
       margin: 0;
-      padding: 32px 24px;
+      padding: 24px 16px 48px;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      background: #0d1117;
-      color: #e6edf3;
+      background: var(--bg);
+      color: var(--text);
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 40px;
+      gap: 16px;
+      transition: background 0.2s ease, color 0.2s ease;
     }
-    .card {
+    .topbar {
       width: 100%;
       max-width: 920px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-sizing: border-box;
+    }
+    .topbar span {
+      font-size: 13px;
+      color: var(--muted);
+      font-family: ui-monospace, Consolas, monospace;
+    }
+    .toggle-btn {
+      cursor: pointer;
+      border: 1px solid var(--accent);
+      background: var(--card);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .toggle-btn:hover { opacity: 0.9; }
+    .readme-wrap {
+      width: 100%;
+      max-width: 920px;
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 24px;
+      padding: 28px;
       box-sizing: border-box;
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      gap: 20px;
     }
-    .card.dark { background: #0d1117; border: 1px solid #30363d; }
-    .card.light { background: #ffffff; color: #1f2328; border: 1px solid #d0d7de; }
-    h2 { margin: 0; font-size: 13px; font-weight: 600; opacity: 0.75; letter-spacing: 0.5px; }
     .banner { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .badges { text-align: center; line-height: 2; }
+    .badges img { vertical-align: middle; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 4px 0; }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 { margin: 12px 0 4px; font-size: 16px; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+    ul { margin: 6px 0 12px; padding-left: 20px; line-height: 1.6; }
+    li { margin-bottom: 4px; }
+    code {
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 12.5px;
+      font-family: ui-monospace, Consolas, monospace;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--card); }
     .row { display: flex; justify-content: space-between; gap: 2%; }
+    .half { width: 49%; }
+    .full { width: 100%; }
     .placeholder {
       border-radius: 8px;
-      padding: 22px 16px;
+      padding: 20px 16px;
+      background: var(--card);
+      border: 1px dashed var(--accent);
+      color: var(--muted);
       font-family: ui-monospace, Consolas, monospace;
       font-size: 13px;
       text-align: center;
       box-sizing: border-box;
     }
-    .dark .placeholder { background: #0A101F; border: 1px dashed #22D3EE; color: #94A3B8; }
-    .light .placeholder { background: #F8FAFC; border: 1px dashed #0891B2; color: #475569; }
-    .half { width: 49%; }
-    .full { width: 100%; }
     .snake-grid { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+    .footer-note { text-align: center; font-size: 13px; color: var(--muted); }
   </style>
 </head>
 <body>
-  <div class="card dark">
-    <h2>DARK MODE PREVIEW · GitHub #0d1117</h2>
-    <img class="banner" src="assets/dark.svg" alt="Dark Banner" />
-    <img class="full" src="https://streak-stats.demolab.com/?user=madhu967&background=0A101F&border=1E293B&stroke=1E293B&ring=22D3EE&fire=10B981&currStreakNum=A78BFA&sideNums=E2E8F0&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=94A3B8&border_radius=8" alt="GitHub Streak" />
-    <div class="row">
-      <div class="placeholder half">
-        <strong style="color:#22D3EE">GitHub Stats Card (49%)</strong><br/><br/>
-        Renders live once you deploy your self-hosted<br/><code>github-readme-stats</code> URL on Vercel
-      </div>
-      <div class="placeholder half">
-        <strong style="color:#22D3EE">Top Languages Card (49%)</strong><br/><br/>
-        Renders live once you deploy your self-hosted<br/><code>github-readme-stats</code> URL on Vercel
-      </div>
-    </div>
-    <div class="placeholder full snake-grid">
-      <strong style="color:#22D3EE">Contribution Snake Preview (Dark Palette)</strong>
-      <svg viewBox="0 0 640 96" width="100%" height="96" xmlns="http://www.w3.org/2000/svg">
-        <g id="dark-cells"></g>
-      </svg>
-      <span style="font-size:11px">Actual animated snake renders from <code>output</code> branch after first GitHub Action run</span>
-    </div>
-    <p style="text-align:center; margin:4px 0 0;">
-      <a href="https://portfolio-ashen-rho-52.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="mailto:ijjimadhu@gmail.com"><img src="https://img.shields.io/badge/Gmail-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Gmail" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A101F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzIyRDNFRSI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
-    </p>
+  <!-- Light / Dark Mode Toggle directly above Phase 1 -->
+  <div class="topbar">
+    <span>madhu967/madhu967 · README Preview</span>
+    <button class="toggle-btn" id="theme-toggle" onclick="toggleTheme()">
+      <span id="theme-icon">☀️</span>
+      <span id="theme-label">Switch to Light Mode</span>
+    </button>
   </div>
 
-  <div class="card light">
-    <h2>LIGHT MODE PREVIEW · GitHub #ffffff</h2>
-    <img class="banner" src="assets/light.svg" alt="Light Banner" />
-    <div class="placeholder full snake-grid">
-      <strong style="color:#0891B2">Contribution Snake Preview (Light Palette)</strong>
-      <svg viewBox="0 0 640 96" width="100%" height="96" xmlns="http://www.w3.org/2000/svg">
-        <g id="light-cells"></g>
-      </svg>
+  <div class="readme-wrap">
+    <!-- 1. Phase 1 Banner -->
+    <img id="banner-img" class="banner" src="assets/dark.svg" alt="Ijji Madhu Venkat — profile.sh --live" />
+
+    <!-- 2. Portfolio, LinkedIn, GitHub, LeetCode, Gmail Links -->
+    <div class="badges">
+      <a href="https://portfolio-ashen-rho-52.vercel.app/" target="_blank">
+        <img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio" />
+      </a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/madhu-venkat-ijji-94a828293/" target="_blank">
+        <img src="https://img.shields.io/badge/LinkedIn-0A101F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzIyRDNFRSI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn" />
+      </a>&nbsp;&nbsp;<a href="https://github.com/madhu967" target="_blank">
+        <img src="https://img.shields.io/badge/GitHub-0A101F?style=for-the-badge&logo=github&logoColor=A78BFA" alt="GitHub" />
+      </a>&nbsp;&nbsp;<a href="https://leetcode.com/u/Ijji_Madhu_venkat/" target="_blank">
+        <img src="https://img.shields.io/badge/LeetCode-0A101F?style=for-the-badge&logo=leetcode&logoColor=10B981" alt="LeetCode" />
+      </a>&nbsp;&nbsp;<a href="mailto:ijjimadhu@gmail.com">
+        <img src="https://img.shields.io/badge/Gmail-0A101F?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Gmail" />
+      </a>
     </div>
+
+    <!-- 3. Streak Card (Total Contributions, Current Streak, Longest Streak) -->
+    <img id="streak-img" class="full" src="https://streak-stats.demolab.com/?user=madhu967&background=0A101F&border=1E293B&stroke=1E293B&ring=22D3EE&fire=10B981&currStreakNum=A78BFA&sideNums=E2E8F0&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=94A3B8&border_radius=8" alt="GitHub Streak" />
+
+    <hr />
+
+    <!-- 4. About Me -->
+    <section>
+      <h2>About Me</h2>
+      <p><strong>Madhu Venkat Ijji</strong> — Full Stack Developer &amp; Aspiring AI Engineer from <strong>Vijayawada, Andhra Pradesh, India</strong>.</p>
+      <ul>
+        <li><strong>Education:</strong> B.Tech in Computer Science and Engineering — <em>Vishnu Institute of Technology, Bhimavaram</em> (<code>Aug 2023 – May 2027</code> · <strong>CGPA: 9.21/10</strong>)</li>
+        <li><strong>Focus:</strong> Building scalable full-stack web apps (MERN, Next.js, FastAPI) and integrating AI workflows (Google Gemini API, LangChain).</li>
+        <li><strong>Leadership &amp; Mentoring:</strong>
+          <ul>
+            <li><strong>Teaching Assistant – Full Stack Development</strong> (<em>Oct 2025 – June 2026</em>) — Mentored <strong>60+ students</strong> in MERN stack development and conducted code review sessions at Vishnu Institute of Technology.</li>
+            <li><strong>Student Ambassador – Web Development</strong> (<em>July 2025</em>) — Delivered workshops on React.js, Next.js, and TypeScript to <strong>50+ students</strong> at LetsUpgrade.</li>
+          </ul>
+        </li>
+        <li><strong>Certifications:</strong> MERN Stack Development Certification (Vishnu Institute of Technology) · Frontend Development Internship Certificate (IISPPR)</li>
+      </ul>
+      <p><strong>Tech Stack:</strong> <code>Java</code> · <code>JavaScript</code> · <code>TypeScript</code> · <code>Python</code> · <code>React.js</code> · <code>Next.js</code> · <code>Tailwind CSS</code> · <code>Node.js</code> · <code>Express.js</code> · <code>FastAPI</code> · <code>REST APIs</code> · <code>JWT</code> · <code>MongoDB</code> · <code>PostgreSQL</code> · <code>MySQL</code> · <code>Firebase</code> · <code>Gemini API</code> · <code>LangChain</code> · <code>Vercel</code> · <code>Render</code> · <code>Cloudinary</code> · <code>Git</code></p>
+    </section>
+
+    <hr />
+
+    <!-- 5. Internship Experience -->
+    <section>
+      <h2>Internship Experience</h2>
+      <h3>Full Stack Developer (MERN Stack) Intern — <em>Yubhian Technologies</em></h3>
+      <div class="meta"><code>Remote</code> · <code>Dec 2025 – June 2026</code></div>
+      <ul>
+        <li>Built and deployed <strong>3 full-stack MERN applications</strong> with CRUD operations, JWT authentication, and RESTful APIs with data validation.</li>
+        <li>Optimized frontend performance using lazy loading, reusable React components, and efficient state management.</li>
+        <li>Handled edge cases and authentication failures to ensure application reliability and stability.</li>
+      </ul>
+
+      <h3>Frontend Developer Intern — <em>International Institute of SDGs and Public Policy Research</em></h3>
+      <div class="meta"><code>Remote</code> · <code>Aug 2025 – Nov 2025</code></div>
+      <ul>
+        <li>Developed responsive web applications using React.js, HTML5, CSS3, JavaScript, and reusable UI components.</li>
+        <li>Optimized rendering performance using efficient state management and debugged production issues to improve stability.</li>
+        <li>Collaborated in an Agile environment using Git for version control and code integration.</li>
+      </ul>
+    </section>
+
+    <hr />
+
+    <!-- 6. Featured Projects -->
+    <section>
+      <h2>Featured Projects</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Project</th>
+            <th>Stack</th>
+            <th>Highlights</th>
+            <th>Links</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>SmartCity – AI-Powered Civic Management System</strong> <em>(2026)</em></td>
+            <td><code>React.js</code>, <code>Node.js</code>, <code>Express.js</code>, <code>MongoDB</code>, <code>Gemini API</code></td>
+            <td>MERN app for reporting and tracking civic issues using images and geolocation; integrates Gemini AI for image analysis and duplicate detection with role-based dashboards and worker assignment.</td>
+            <td><a href="https://github.com/madhu967/SmartCity-Civic-Intelligence-Platform" target="_blank">GitHub</a> · <a href="https://smart-city-civic-intelligence-platf-kohl.vercel.app" target="_blank">Live Demo</a></td>
+          </tr>
+          <tr>
+            <td><strong>Hospital Booking Platform (Prescripto)</strong> <em>(2025)</em></td>
+            <td><code>React.js</code>, <code>Node.js</code>, <code>Express.js</code>, <code>MongoDB</code>, <code>Cloudinary</code>, <code>Stripe</code></td>
+            <td>Full-stack appointment scheduling platform with role-based access control, Stripe payments, Cloudinary image management, and concurrent booking conflict protection.</td>
+            <td><a href="https://github.com/madhu967/Prescripto" target="_blank">GitHub</a> · <a href="https://prescripto-eight-alpha.vercel.app/" target="_blank">Live Demo</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr />
+
+    <!-- 7. Stats Cards + Contribution Snake -->
+    <section>
+      <h2>GitHub Analytics &amp; Activity</h2>
+      <div class="row" style="margin-bottom: 16px;">
+        <div class="placeholder half">
+          <strong style="color:var(--accent)">GitHub Stats Card (49%)</strong><br/><br/>
+          Renders live once you deploy your self-hosted<br/><code>github-readme-stats</code> URL on Vercel
+        </div>
+        <div class="placeholder half">
+          <strong style="color:var(--accent)">Top Languages Card (49%)</strong><br/><br/>
+          Renders live once you deploy your self-hosted<br/><code>github-readme-stats</code> URL on Vercel
+        </div>
+      </div>
+      <div class="placeholder full snake-grid">
+        <strong style="color:var(--accent)">Contribution Snake Preview (<span id="snake-mode-lbl">Dark</span> Palette)</strong>
+        <svg viewBox="0 0 640 96" width="100%" height="96" xmlns="http://www.w3.org/2000/svg">
+          <g id="snake-cells"></g>
+        </svg>
+        <span style="font-size:11px">Actual animated snake renders from <code>output</code> branch after first GitHub Action run</span>
+      </div>
+    </section>
+
+    <hr />
+
+    <!-- 8. Final Footer -->
+    <div class="footer-note">
+      Vijayawada, Andhra Pradesh, India · <a href="mailto:ijjimadhu@gmail.com">ijjimadhu@gmail.com</a>
+    </div>
+    <img class="full" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A101F,50:0891B2,100:7C3AED&height=110&section=footer" alt="Footer" />
   </div>
 
   <script>
-    function drawMockGrid(id, colors, snakeColor) {
-      const g = document.getElementById(id);
+    let isDark = true;
+
+    function drawSnakeGrid(colors, snakeColor) {
+      const g = document.getElementById("snake-cells");
+      g.innerHTML = "";
       const ns = "http://www.w3.org/2000/svg";
       for (let c = 0; c < 52; c++) {
         for (let r = 0; r < 7; r++) {
@@ -101,7 +291,6 @@
           g.appendChild(rect);
         }
       }
-      // Draw sample snake path
       const snakePts = [[18,3],[19,3],[20,3],[21,3],[22,3],[22,4],[22,5],[23,5],[24,5]];
       snakePts.forEach(([c, r], i) => {
         const rect = document.createElementNS(ns, "rect");
@@ -114,8 +303,22 @@
         g.appendChild(rect);
       });
     }
-    drawMockGrid("dark-cells", ["#2d3343","#2e1065","#5b21b6","#7c3aed","#a78bfa"], "#22D3EE");
-    drawMockGrid("light-cells", ["#e2e8f0","#ddd6fe","#a78bfa","#7c3aed","#5b21b6"], "#0891B2");
+
+    function toggleTheme() {
+      isDark = !isDark;
+      document.body.classList.toggle("light", !isDark);
+      document.getElementById("banner-img").src = isDark ? "assets/dark.svg" : "assets/light.svg";
+      document.getElementById("theme-icon").textContent = isDark ? "☀️" : "🌙";
+      document.getElementById("theme-label").textContent = isDark ? "Switch to Light Mode" : "Switch to Dark Mode";
+      document.getElementById("snake-mode-lbl").textContent = isDark ? "Dark" : "Light";
+      if (isDark) {
+        drawSnakeGrid(["#2d3343","#2e1065","#5b21b6","#7c3aed","#a78bfa"], "#22D3EE");
+      } else {
+        drawSnakeGrid(["#e2e8f0","#ddd6fe","#a78bfa","#7c3aed","#5b21b6"], "#0891B2");
+      }
+    }
+
+    drawSnakeGrid(["#2d3343","#2e1065","#5b21b6","#7c3aed","#a78bfa"], "#22D3EE");
   </script>
 </body>
 </html>
