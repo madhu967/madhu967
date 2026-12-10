@@ -75,10 +75,10 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=madhu967&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" height="190" alt="GitHub Stats" />
+  <!-- <img src="https://github-readme-stats.vercel.app/api?username=madhu967&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" height="190" alt="GitHub Stats" /> -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=madhu967&theme=radical&hide_border=true&background=0d1117" height="190" alt="GitHub Streak" />
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhu967&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhu967&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" alt="Top Languages" /> -->
 </div>
 
 
