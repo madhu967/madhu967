@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -73,7 +74,12 @@ async function main() {
     results.map(({ file, svg }) => fs.writeFile(path.join(CARDS_DIR, file), svg, 'utf8')),
   );
 
-  const readme = buildReadme(config);
+  const hashes = {};
+  for (const { file, svg } of results) {
+    hashes[file] = crypto.createHash('sha256').update(svg).digest('hex').slice(0, 8);
+  }
+
+  const readme = buildReadme(config, hashes);
   await fs.writeFile(path.join(REPO_ROOT, 'README.md'), readme, 'utf8');
 
   console.log(
