@@ -149,6 +149,12 @@
       const linkCard = (href, name, alt) => `<a href="${href}" target="_blank" rel="noopener">${card(name, alt)}</a>`;
       return `
         <div class="row full">${card('header', 'Header card')}</div>
+        <div class="row links">
+          ${linkCard('https://portfolio-ashen-rho-52.vercel.app/', 'link-1', 'Portfolio')}
+          ${linkCard('https://www.linkedin.com/in/madhu-venkat-ijji-94a828293/', 'link-2', 'LinkedIn')}
+          ${linkCard('https://leetcode.com/u/Ijji_Madhu_venkat/', 'link-3', 'LeetCode')}
+          ${linkCard('mailto:ijjimadhu@gmail.com', 'link-4', 'Email')}
+        </div>
         <div class="row full">${card('about', 'About git log card')}</div>
         <div class="row full">${card('experience', 'Internship experience card')}</div>
         <div class="row full">${card('stack', 'Tech stack card')}</div>
@@ -165,18 +171,12 @@
         <div class="row full">${card('streak', 'Contribution graph')}</div>
         <div class="row full">${card('projects-heading', 'Featured projects heading')}</div>
         <div class="row pair">
-          ${linkCard('https://github.com/madhu967/SmartCity-Civic-Intelligence-Platform', 'project-1', 'SmartCity Civic Intelligence Platform')}
+          ${linkCard('https://github.com/madhu967/SmartCity-Civic-Intelligence-Platform', 'project-1', 'SmartCity Civic AI')}
           ${linkCard('https://github.com/madhu967/Prescripto', 'project-2', 'Prescripto')}
         </div>
         <div class="row pair">
-          ${linkCard('https://github.com/madhu967/AI_Integrated_blog_Platform', 'project-3', 'AI Integrated Blog Platform')}
+          ${linkCard('https://github.com/madhu967/AI_Integrated_blog_Platform', 'project-3', 'AI Integrated Blog')}
           ${linkCard('https://github.com/madhu967/FastApi', 'project-4', 'FastApi')}
-        </div>
-        <div class="row links">
-          ${linkCard('https://portfolio-ashen-rho-52.vercel.app/', 'link-1', 'Portfolio')}
-          ${linkCard('https://www.linkedin.com/in/madhu-venkat-ijji-94a828293/', 'link-2', 'LinkedIn')}
-          ${linkCard('https://leetcode.com/u/Ijji_Madhu_venkat/', 'link-3', 'LeetCode')}
-          ${linkCard('mailto:ijjimadhu@gmail.com', 'link-4', 'Email')}
         </div>
       `;
     }
