@@ -1,9 +1,9 @@
 const DEFAULT_LIGHT = {
-  card: '#FBF3EC',
-  border: '#EAD3CC',
-  text: '#1E0B0C',
-  secondary: '#7A5E5A',
-  squares: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'],
+  card: '#F6F8FA',
+  border: '#D0D7DE',
+  text: '#1F2328',
+  secondary: '#656D76',
+  squares: ['#EAEFF5', '#B8B8E6', '#5252A8', '#1A1A6B', '#020224'],
 };
 
 const DEFAULT_DARK = {
@@ -11,7 +11,7 @@ const DEFAULT_DARK = {
   border: '#262626',
   text: '#FBF3EC',
   secondary: '#A98F8B',
-  squares: ['#111111', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
+  squares: ['#111111', '#020224', '#0D0D52', '#1C1C8C', '#3333BD'],
 };
 
 function parseHex(hex) {

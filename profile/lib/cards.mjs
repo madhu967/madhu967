@@ -653,6 +653,16 @@ export async function renderStreakCard(config, theme, data) {
   const gx0 = Math.round((W - totalGridW) / 2);
   const gy0 = 104;
 
+  const jupyterBlue =
+    theme.mode === 'dark' ? theme.squares[3] : mixHex(theme.squares[3], theme.squares[2], 0.52);
+  const graphSquares = [
+    theme.squares[0],
+    mixHex(theme.card, jupyterBlue, 0.42),
+    mixHex(theme.card, jupyterBlue, 0.65),
+    mixHex(theme.card, jupyterBlue, 0.85),
+    jupyterBlue,
+  ];
+
   const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   let lastMonth = -1;
   const monthLabels = [];
@@ -679,11 +689,11 @@ export async function renderStreakCard(config, theme, data) {
 
       if (isLongest) {
         calRects.push(
-          `<rect x="${(Number(x) - 0.6).toFixed(1)}" y="${(Number(y) - 0.6).toFixed(1)}" width="${sq + 1.2}" height="${sq + 1.2}" rx="3.5" fill="${theme.accentStrong}" stroke="${theme.text}" stroke-width="1.5"/>`,
+          `<rect x="${(Number(x) - 0.6).toFixed(1)}" y="${(Number(y) - 0.6).toFixed(1)}" width="${sq + 1.2}" height="${sq + 1.2}" rx="3.5" fill="${jupyterBlue}" stroke="${theme.text}" stroke-width="1.5"/>`,
         );
       } else {
         calRects.push(
-          `<rect x="${x}" y="${y}" width="${sq}" height="${sq}" rx="3.5" fill="${theme.squares[lvl]}"/>`,
+          `<rect x="${x}" y="${y}" width="${sq}" height="${sq}" rx="3.5" fill="${graphSquares[lvl]}"/>`,
         );
       }
     });
@@ -691,7 +701,7 @@ export async function renderStreakCard(config, theme, data) {
 
   const legendX = gx0;
   const legendY = gy0 + 7 * pitch + 24;
-  const legendSquares = theme.squares
+  const legendSquares = graphSquares
     .map(
       (col, idx) =>
         `<rect x="${legendX + 48 + idx * 20}" y="${legendY - 12}" width="15" height="15" rx="3" fill="${col}"/>`,
@@ -699,7 +709,7 @@ export async function renderStreakCard(config, theme, data) {
     .join('');
 
   const body =
-    `<rect x="36" y="28" width="14" height="14" rx="3" fill="${theme.accent}"/>` +
+    `<rect x="36" y="28" width="14" height="14" rx="3" fill="${jupyterBlue}"/>` +
     `<text x="60" y="41" font-size="19" font-weight="700" fill="${theme.text}">CONTRIBUTION GRAPH</text>` +
     sampleBadge(theme, 1244, 41, data.isSample, `${weeks.length} weeks`) +
     `<line x1="36" y1="62" x2="1244" y2="62" stroke="${theme.border}" stroke-width="1"/>` +
@@ -710,7 +720,7 @@ export async function renderStreakCard(config, theme, data) {
     `<text x="${legendX}" y="${legendY}" font-size="13.5" fill="${theme.secondary}">Less</text>` +
     legendSquares +
     `<text x="${legendX + 156}" y="${legendY}" font-size="13.5" fill="${theme.secondary}">More</text>` +
-    `<rect x="${legendX + 236}" y="${legendY - 12}" width="15" height="15" rx="3" fill="${theme.accentStrong}" stroke="${theme.text}" stroke-width="1.4"/>` +
+    `<rect x="${legendX + 236}" y="${legendY - 12}" width="15" height="15" rx="3" fill="${jupyterBlue}" stroke="${theme.text}" stroke-width="1.4"/>` +
     `<text x="${legendX + 260}" y="${legendY}" font-size="13.5" fill="${theme.secondary}">Longest streak (${streak.longestStreak.count} days)</text>`;
 
   return wrapSvg({
