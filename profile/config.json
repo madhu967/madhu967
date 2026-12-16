@@ -1,0 +1,144 @@
+{
+  "username": "madhu967",
+  "name": "Ijji Madhu Venkat",
+  "pixelName": ["IJJI MADHU", "VENKAT"],
+  "role": "Full Stack Developer · Aspiring AI Engineer",
+  "location": "Vijayawada, AP, India",
+  "photo": "profile.jpg",
+  "accent": "red",
+  "animation": {
+    "loopSeconds": 12
+  },
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  },
+  "about": [
+    {
+      "message": "Full Stack Intern @ Yubhian Technologies — 3 MERN apps, JWT & REST APIs",
+      "date": "Dec 2025 - Jun 2026"
+    },
+    {
+      "message": "Teaching Assistant (Full Stack) @ Vishnu Inst. of Tech — 60+ students",
+      "date": "Oct 2025 - Jun 2026"
+    },
+    {
+      "message": "Frontend Intern @ IISPPR — responsive React UI & Agile delivery",
+      "date": "Aug 2025 - Nov 2025"
+    },
+    {
+      "message": "Student Ambassador @ LetsUpgrade — React, Next.js & TS workshops",
+      "date": "Jul 2025"
+    },
+    {
+      "message": "B.Tech CSE @ Vishnu Inst. of Tech, Bhimavaram — CGPA 9.21/10",
+      "date": "2023 - 2027"
+    },
+    {
+      "message": "Focus: scalable MERN / Next.js / FastAPI apps & Gemini AI workflows",
+      "date": "Vijayawada, IN"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "Bootstrap", "icon": "bootstrap" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Gemini AI", "icon": "googlegemini" },
+    { "name": "LangChain", "icon": "langchain" },
+    { "name": "Cloudinary", "icon": "cloudinary" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Postman", "icon": "postman" },
+    { "name": "VS Code", "icon": "vscode" }
+  ],
+  "projects": [
+    {
+      "name": "SmartCity Civic AI",
+      "description": "MERN civic issue reporting & tracking with Gemini AI image analysis and duplicate detection.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["React", "Node.js", "MongoDB", "Gemini AI"],
+      "url": "https://github.com/madhu967/SmartCity-Civic-Intelligence-Platform"
+    },
+    {
+      "name": "Prescripto",
+      "description": "Full-stack hospital appointment scheduling with RBAC, Stripe payments & conflict protection.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["React", "Express", "Stripe", "Cloudinary"],
+      "url": "https://github.com/madhu967/Prescripto"
+    },
+    {
+      "name": "AI Integrated Blog",
+      "description": "Full-stack publishing platform integrating AI-assisted drafting and RESTful content APIs.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["MERN", "JWT", "AI Workflows", "REST API"],
+      "url": "https://github.com/madhu967/AI_Integrated_blog_Platform"
+    },
+    {
+      "name": "FastApi",
+      "description": "Modular Python backend services and typed REST endpoints built with FastAPI & Pydantic.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["Python", "FastAPI", "OpenAPI", "Backend"],
+      "url": "https://github.com/madhu967/FastApi"
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "sublabel": "vercel.app",
+      "icon": "vercel",
+      "url": "https://portfolio-ashen-rho-52.vercel.app/"
+    },
+    {
+      "label": "LinkedIn",
+      "sublabel": "madhu-venkat-ijji",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/madhu-venkat-ijji-94a828293/"
+    },
+    {
+      "label": "LeetCode",
+      "sublabel": "Ijji_Madhu_venkat",
+      "icon": "leetcode",
+      "url": "https://leetcode.com/u/Ijji_Madhu_venkat/"
+    },
+    {
+      "label": "Email",
+      "sublabel": "ijjimadhu@gmail.com",
+      "icon": "gmail",
+      "url": "mailto:ijjimadhu@gmail.com"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "doneText": "Everything up-to-date"
+  }
+}

@@ -1,103 +1,42 @@
-<!-- 1. PHASE 1: Animated Terminal Banner (Dark / Light auto-switch) -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/light.svg" />
-    <img alt="Ijji Madhu Venkat — profile.sh --live" src="assets/dark.svg" width="100%" />
-  </picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" /><img alt="Ijji Madhu Venkat — Header" src="profile/cards/header-dark.svg" width="100%" /></picture>
 </p>
 
-<!-- 2. Links Row: Portfolio, LinkedIn, GitHub, LeetCode, Email -->
 <p align="center">
-  <a href="https://portfolio-ashen-rho-52.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio" />
-  </a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/madhu-venkat-ijji-94a828293/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A101F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzIyRDNFRSI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn" />
-  </a>&nbsp;&nbsp;<a href="https://github.com/madhu967">
-    <img src="https://img.shields.io/badge/GitHub-0A101F?style=for-the-badge&logo=github&logoColor=A78BFA" alt="GitHub" />
-  </a>&nbsp;&nbsp;<a href="https://leetcode.com/u/Ijji_Madhu_venkat/">
-    <img src="https://img.shields.io/badge/LeetCode-0A101F?style=for-the-badge&logo=leetcode&logoColor=10B981" alt="LeetCode" />
-  </a>&nbsp;&nbsp;<a href="mailto:ijjimadhu@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-0A101F?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Gmail" />
-  </a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg" /><img alt="Ijji Madhu Venkat — About git log" src="profile/cards/about-dark.svg" width="100%" /></picture>
 </p>
 
----
-
-## 👨‍💻 About Me
-
-**Madhu Venkat Ijji** — Full Stack Developer & Aspiring AI Engineer from **Vijayawada, Andhra Pradesh, India**.
-
-- **Education:** B.Tech in Computer Science and Engineering — *Vishnu Institute of Technology, Bhimavaram* (`Aug 2023 – May 2027` · **CGPA: 9.21/10**)
-- **Focus:** Building scalable full-stack web apps (MERN, Next.js, FastAPI) and integrating AI workflows (Google Gemini API, LangChain).
-- **Leadership & Mentoring:**
-  - **Teaching Assistant – Full Stack Development** *(Oct 2025 – June 2026)* — Mentored **60+ students** in MERN stack development and conducted code review sessions at Vishnu Institute of Technology.
-  - **Student Ambassador – Web Development** *(July 2025)* — Delivered workshops on React.js, Next.js, and TypeScript to **50+ students** at LetsUpgrade.
-- **Certifications:** MERN Stack Development Certification (Vishnu Institute of Technology) · Frontend Development Internship Certificate (IISPPR)
-
----
-
-## 🛠️ Tech Stack & Tools
-
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,java,ts,python,html,css,react,nextjs,tailwindcss,bootstrap,nodejs,express,fastapi,mongodb,postgresql,mysql,firebase,cloudinary,imagekit,git,github,postman,vscode,pandas,numpy,matplotlib,seaborn,langchain&perline=9&theme=dark" alt="Ijji Madhu's Skills" />
-  </a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" /><img alt="Ijji Madhu Venkat — Tech Stack" src="profile/cards/stack-dark.svg" width="100%" /></picture>
 </p>
 
-<br/>
-
-## 💼 Internship Experience
-
-### Full Stack Developer (MERN Stack) Intern — *Yubhian Technologies*
-`Remote` · `Dec 2025 – June 2026`
-- Built and deployed **3 full-stack MERN applications** with CRUD operations, JWT authentication, and RESTful APIs with data validation.
-- Optimized frontend performance using lazy loading, reusable React components, and efficient state management.
-- Handled edge cases and authentication failures to ensure application reliability and stability.
-
-### Frontend Developer Intern — *International Institute of SDGs and Public Policy Research*
-`Remote` · `Aug 2025 – Nov 2025`
-- Developed responsive web applications using React.js, HTML5, CSS3, JavaScript, and reusable UI components.
-- Optimized rendering performance using efficient state management and debugged production issues to improve stability.
-- Collaborated in an Agile environment using Git for version control and code integration.
-
----
-
-## 🚀 Featured Projects
-
-| Project | Stack | Highlights | Links |
-| :--- | :--- | :--- | :--- |
-| **SmartCity – AI-Powered Civic Management System** *(2026)* | `React.js`, `Node.js`, `Express.js`, `MongoDB`, `Gemini API` | MERN app for reporting and tracking civic issues using images and geolocation; integrates Gemini AI for image analysis and duplicate detection with role-based dashboards and worker assignment. | [GitHub](https://github.com/madhu967/SmartCity-Civic-Intelligence-Platform) · [Live Demo](https://smart-city-civic-intelligence-platf-kohl.vercel.app) |
-| **Hospital Booking Platform (Prescripto)** *(2025)* | `React.js`, `Node.js`, `Express.js`, `MongoDB`, `Cloudinary`, `Stripe` | Full-stack appointment scheduling platform with role-based access control, Stripe payments, Cloudinary image management, and concurrent booking conflict protection. | [GitHub](https://github.com/madhu967/Prescripto) · [Live Demo](https://prescripto-eight-alpha.vercel.app/) |
-
-<br/>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=madhu967&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" height="190" alt="GitHub Stats" /> -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=madhu967&theme=radical&hide_border=true&background=0d1117" height="190" alt="GitHub Streak" />
-  <br/>
-  <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhu967&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" alt="Top Languages" /> -->
-</div>
-
-
-
-
-
-<!-- Uncomment after the Generate Contribution Snake workflow runs green (creates the output branch)
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/madhu967/madhu967/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/madhu967/madhu967/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/madhu967/madhu967/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg" /><img alt="Ijji Madhu Venkat — GitHub Stats" src="profile/cards/stats-dark.svg" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg" /><img alt="Ijji Madhu Venkat — Top Languages" src="profile/cards/languages-dark.svg" width="49%" /></picture>
 </p>
--->
 
----
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg" /><img alt="Ijji Madhu Venkat — Contribution Streak" src="profile/cards/streak-dark.svg" width="100%" /></picture>
+</p>
 
-<div align="center">
-  <h3>Let's Connect and Build Something Amazing!</h3>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="Footer" />
-</div>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg" /><img alt="Ijji Madhu Venkat — Featured Projects" src="profile/cards/projects-heading-dark.svg" width="100%" /></picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/madhu967/SmartCity-Civic-Intelligence-Platform"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" /><img alt="SmartCity Civic AI repository card" src="profile/cards/project-1-dark.svg" width="49%" /></picture></a>
+  <a href="https://github.com/madhu967/Prescripto"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" /><img alt="Prescripto repository card" src="profile/cards/project-2-dark.svg" width="49%" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/madhu967/AI_Integrated_blog_Platform"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" /><img alt="AI Integrated Blog repository card" src="profile/cards/project-3-dark.svg" width="49%" /></picture></a>
+  <a href="https://github.com/madhu967/FastApi"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" /><img alt="FastApi repository card" src="profile/cards/project-4-dark.svg" width="49%" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://portfolio-ashen-rho-52.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" /><img alt="Portfolio link" src="profile/cards/link-1-dark.svg" width="23%" /></picture></a>
+  <a href="https://www.linkedin.com/in/madhu-venkat-ijji-94a828293/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg" /><img alt="LinkedIn link" src="profile/cards/link-2-dark.svg" width="23%" /></picture></a>
+  <a href="https://leetcode.com/u/Ijji_Madhu_venkat/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" /><img alt="LeetCode link" src="profile/cards/link-3-dark.svg" width="23%" /></picture></a>
+  <a href="mailto:ijjimadhu@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg" /><img alt="Email link" src="profile/cards/link-4-dark.svg" width="23%" /></picture></a>
+</p>
+
