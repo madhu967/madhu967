@@ -2,7 +2,9 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
+  getContributionMetrics,
   renderAboutCard,
+  renderContributionMetricCard,
   renderExperienceCard,
   renderHeaderCard,
   renderLanguagesCard,
@@ -38,6 +40,13 @@ async function main() {
     jobs.push({ file: `stack-${mode}.svg`, promise: renderStackCard(config, theme) });
     jobs.push({ file: `stats-${mode}.svg`, promise: renderStatsCard(config, theme, data) });
     jobs.push({ file: `languages-${mode}.svg`, promise: renderLanguagesCard(config, theme, data) });
+    const metrics = getContributionMetrics(data);
+    metrics.forEach((metric) => {
+      jobs.push({
+        file: `${metric.id}-${mode}.svg`,
+        promise: renderContributionMetricCard(config, theme, metric, data.isSample),
+      });
+    });
     jobs.push({ file: `streak-${mode}.svg`, promise: renderStreakCard(config, theme, data) });
     jobs.push({ file: `projects-heading-${mode}.svg`, promise: renderProjectsHeadingCard(config, theme) });
 

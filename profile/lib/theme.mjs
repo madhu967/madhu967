@@ -108,11 +108,11 @@ export function escapeXml(str) {
 }
 
 /**
- * Generates delay classes (.d0 .. .dN) and core SVG animation rules.
- * Plays smoothly ONCE on load (forwards / both) with NO looping/flashing,
- * then stays completely solid until page reload.
+ * Generates delay classes (.d0 .. .dN) and calm, non-flashing entrance animations.
+ * Elements are visible from frame 0 (no opacity:0 blank flash, no strobing, no loop)
+ * and settle smoothly into place once on load.
  */
-export function buildBaseStyles({ fontCss, delaySteps = 44, maxDelaySec = 1.25 }) {
+export function buildBaseStyles({ fontCss, delaySteps = 24, maxDelaySec = 0.45 }) {
   const stepMs = Math.round((maxDelaySec * 1000) / Math.max(1, delaySteps - 1));
   const delayRules = [];
   for (let i = 0; i < delaySteps; i++) {
@@ -122,24 +122,24 @@ export function buildBaseStyles({ fontCss, delaySteps = 44, maxDelaySec = 1.25 }
   return `${fontCss}
   *{font-family:'JetBrains Mono',monospace;box-sizing:border-box}
   text{font-family:'JetBrains Mono',monospace}
-  .sq-pop{transform-box:fill-box;transform-origin:center;animation:sqPop 0.42s cubic-bezier(0.22,1,0.36,1) 1 both}
-  .sq-flip{transform-box:fill-box;transform-origin:center;animation:sqFlip 0.48s cubic-bezier(0.22,1,0.36,1) 1 both}
-  .sq-drop{transform-box:fill-box;transform-origin:center;animation:sqDrop 0.48s cubic-bezier(0.22,1,0.36,1) 1 both}
-  .row-fade{transform-box:fill-box;transform-origin:left center;animation:rowFade 0.45s ease-out 1 both}
+  .sq-pop{transform-box:fill-box;transform-origin:center;animation:sqPop 0.38s ease-out 1 both}
+  .sq-flip{transform-box:fill-box;transform-origin:center;animation:sqFlip 0.38s ease-out 1 both}
+  .sq-drop{transform-box:fill-box;transform-origin:center;animation:sqDrop 0.4s ease-out 1 both}
+  .row-fade{transform-box:fill-box;transform-origin:left center;animation:rowFade 0.38s ease-out 1 both}
   @keyframes sqPop{
-    0%{opacity:0;transform:scale(0.25)}
+    0%{opacity:0.55;transform:scale(0.92)}
     100%{opacity:1;transform:scale(1)}
   }
   @keyframes sqFlip{
-    0%{opacity:0;transform:scaleX(0)}
-    100%{opacity:1;transform:scaleX(1)}
+    0%{opacity:0.55;transform:scale(0.94)}
+    100%{opacity:1;transform:scale(1)}
   }
   @keyframes sqDrop{
-    0%{opacity:0;transform:translateY(-22px) scale(0.75)}
-    100%{opacity:1;transform:translateY(0) scale(1)}
+    0%{opacity:0.55;transform:translateY(-8px)}
+    100%{opacity:1;transform:translateY(0)}
   }
   @keyframes rowFade{
-    0%{opacity:0;transform:translateX(-10px)}
+    0%{opacity:0.55;transform:translateX(-6px)}
     100%{opacity:1;transform:translateX(0)}
   }
   ${delayRules.join('')}
@@ -148,7 +148,7 @@ export function buildBaseStyles({ fontCss, delaySteps = 44, maxDelaySec = 1.25 }
   }`;
 }
 
-export function delayClass(fraction, delaySteps = 44) {
+export function delayClass(fraction, delaySteps = 24) {
   const clamped = Math.max(0, Math.min(1, fraction));
   return `d${Math.round(clamped * (delaySteps - 1))}`;
 }

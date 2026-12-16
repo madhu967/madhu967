@@ -104,7 +104,8 @@
       height: auto;
       display: block;
     }
-    .row.links > a {
+    .row.links > a,
+    .row.links > img {
       width: 23%;
       display: block;
     }
@@ -155,7 +156,13 @@
           ${card('stats', 'GitHub stats')}
           ${card('languages', 'Top languages')}
         </div>
-        <div class="row full">${card('streak', 'Contribution streak')}</div>
+        <div class="row links">
+          ${card('contrib-total', 'Total Contributions')}
+          ${card('contrib-commits', 'Total Commits')}
+          ${card('contrib-current', 'Current Streak')}
+          ${card('contrib-longest', 'Longest Streak')}
+        </div>
+        <div class="row full">${card('streak', 'Contribution graph')}</div>
         <div class="row full">${card('projects-heading', 'Featured projects heading')}</div>
         <div class="row pair">
           ${linkCard('https://github.com/madhu967/SmartCity-Civic-Intelligence-Platform', 'project-1', 'SmartCity Civic Intelligence Platform')}

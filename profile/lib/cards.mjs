@@ -40,11 +40,11 @@ function wrapText(text, maxChars, maxLines = 2) {
   return lines;
 }
 
-function fmtDate(iso) {
+function fmtShortDate(iso) {
   if (!iso) return '—';
   const [y, m, d] = iso.split('-').map(Number);
   const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  return `${months[(m || 1) - 1]} ${d}, ${y}`;
+  return `${months[(m || 1) - 1]} ${d}, '${String(y).slice(-2)}`;
 }
 
 function sampleBadge(theme, x, y, isSample, altLabel = '') {
@@ -94,16 +94,14 @@ export async function renderHeaderCard(config, theme, portrait) {
 
   const patId = `hdr-bg-dots-${theme.mode}`;
   const portraitFg = [];
-  const maxDiag = portrait.cols + portrait.rows - 2;
 
   for (const cell of portrait.cells) {
     if (!cell.bg) {
       const cx = (px0 + cell.x * pPitch).toFixed(2);
       const cy = (py0 + cell.y * pPitch).toFixed(2);
-      const d = delayClass((cell.x + cell.y) / maxDiag);
       const fill = theme.portraitShades[cell.shade];
       portraitFg.push(
-        `<rect class="sq-pop ${d}" x="${cx}" y="${cy}" width="${pSq.toFixed(2)}" height="${pSq.toFixed(2)}" rx="0.9" fill="${fill}"/>`,
+        `<rect x="${cx}" y="${cy}" width="${pSq.toFixed(2)}" height="${pSq.toFixed(2)}" rx="0.9" fill="${fill}"/>`,
       );
     }
   }
@@ -152,53 +150,30 @@ export async function renderHeaderCard(config, theme, portrait) {
       }
 
       if (nameCells.has(key)) {
-        const dc = delayClass(c / (cols - 1));
         nameRects.push(
-          `<rect class="sq-pop ${dc}" x="${rx}" y="${ry}" width="${gSq}" height="${gSq}" rx="2" fill="${theme.accentStrong}"/>`,
-        );
-        nameClipRects.push(
-          `<rect x="${rx}" y="${ry}" width="${gSq}" height="${gSq}" rx="2"/>`,
+          `<rect x="${rx}" y="${ry}" width="${gSq}" height="${gSq}" rx="2" fill="${theme.accentStrong}"/>`,
         );
       }
     }
   }
 
-  const sweepClipId = `hdr-name-clip-${theme.mode}`;
-  const sweepGradId = `hdr-sweep-${theme.mode}`;
   const defs =
     `<pattern id="${patId}" x="${px0.toFixed(2)}" y="${py0.toFixed(2)}" width="${pPitch.toFixed(3)}" height="${pPitch.toFixed(3)}" patternUnits="userSpaceOnUse">` +
     `<rect x="0" y="0" width="${pSq.toFixed(2)}" height="${pSq.toFixed(2)}" rx="0.9" fill="${theme.squares[0]}"/>` +
-    `</pattern>` +
-    `<clipPath id="${sweepClipId}">${nameClipRects.join('')}</clipPath>` +
-    `<linearGradient id="${sweepGradId}" x1="0%" y1="0%" x2="100%" y2="0%">` +
-    `<stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>` +
-    `<stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.72"/>` +
-    `<stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>` +
-    `</linearGradient>`;
-
-  const extraCss =
-    `.light-sweep{animation:lightSweep 1.6s ease-in-out 0.9s 1 both}` +
-    `@keyframes lightSweep{` +
-    `0%{transform:translateX(-260px);opacity:0}` +
-    `20%,75%{opacity:0.85}` +
-    `100%{transform:translateX(960px);opacity:0}` +
-    `}`;
+    `</pattern>`;
 
   const legendSquares = theme.squares
     .map(
       (col, idx) =>
-        `<rect class="sq-pop ${delayClass(idx / 4)}" x="${1154 + idx * 18}" y="370" width="14" height="14" rx="3" fill="${col}"/>`,
+        `<rect x="${1154 + idx * 18}" y="370" width="14" height="14" rx="3" fill="${col}"/>`,
     )
     .join('');
 
   const body =
     `<rect x="${px0.toFixed(2)}" y="${py0.toFixed(2)}" width="${gridW.toFixed(2)}" height="${gridH.toFixed(2)}" fill="url(#${patId})"/>` +
-    `<g>${portraitFg.join('')}</g>` +
+    `<g class="row-fade d0">${portraitFg.join('')}</g>` +
     `<g>${bgGrid.join('')}</g>` +
-    `<g>${nameRects.join('')}</g>` +
-    `<g clip-path="url(#${sweepClipId})">` +
-    `<rect class="light-sweep" x="${gx0 - 120}" y="${gy0 - 20}" width="180" height="270" transform="skewX(-18)" fill="url(#${sweepGradId})"/>` +
-    `</g>` +
+    `<g class="row-fade d2">${nameRects.join('')}</g>` +
     `<line x1="372" y1="306" x2="1244" y2="306" stroke="${theme.border}" stroke-width="1"/>` +
     `<text x="372" y="346" font-size="25" font-weight="700" fill="${theme.text}">${escapeXml(config.role)}</text>` +
     `<text x="372" y="382" font-size="18" fill="${theme.secondary}">${escapeXml(config.location)}  ·  @${escapeXml(config.username)}</text>` +
@@ -211,7 +186,6 @@ export async function renderHeaderCard(config, theme, portrait) {
     title: `${config.name} — Header`,
     theme,
     defs,
-    extraCss,
     body,
   });
 }
@@ -595,10 +569,81 @@ export async function renderLanguagesCard(config, theme, data) {
   });
 }
 
+export function getContributionMetrics(data) {
+  const streak = data.streak;
+  const curRange =
+    streak.currentStreak.count > 0
+      ? `${fmtShortDate(streak.currentStreak.startDate)} – ${fmtShortDate(streak.currentStreak.endDate)}`
+      : 'No active streak';
+  const longRange =
+    streak.longestStreak.count > 0
+      ? `${fmtShortDate(streak.longestStreak.startDate)} – ${fmtShortDate(streak.longestStreak.endDate)}`
+      : '—';
+  const totalRange = `${fmtShortDate(streak.firstDate)} – ${fmtShortDate(streak.lastDate)}`;
+
+  return [
+    {
+      id: 'contrib-total',
+      label: 'Total Contributions',
+      value: String(streak.totalContributions),
+      sub: totalRange,
+      color: themeColorKey(3),
+    },
+    {
+      id: 'contrib-commits',
+      label: 'Total Commits',
+      value: String(data.stats?.commits ?? 0),
+      sub: 'Public commits',
+      color: themeColorKey(4),
+    },
+    {
+      id: 'contrib-current',
+      label: 'Current Streak',
+      value: `${streak.currentStreak.count} days`,
+      sub: curRange,
+      color: themeColorKey(4),
+    },
+    {
+      id: 'contrib-longest',
+      label: 'Longest Streak',
+      value: `${streak.longestStreak.count} days`,
+      sub: longRange,
+      color: 'accentStrong',
+    },
+  ];
+}
+
+function themeColorKey(idx) {
+  return idx;
+}
+
+export async function renderContributionMetricCard(config, theme, metric, isSample) {
+  const W = 300;
+  const H = 114;
+  const accentColor =
+    metric.color === 'accentStrong' ? theme.accentStrong : theme.squares[metric.color];
+
+  const body =
+    `<rect x="18" y="20" width="10" height="74" rx="3" fill="${accentColor}"/>` +
+    `<text x="40" y="36" font-size="14" font-weight="700" fill="${theme.secondary}">${escapeXml(metric.label)}</text>` +
+    `<text x="40" y="69" font-size="28" font-weight="700" fill="${theme.text}">${escapeXml(metric.value)}</text>` +
+    `<text x="40" y="92" font-size="12.5" fill="${theme.secondary}">${escapeXml(metric.sub)}</text>` +
+    (isSample
+      ? `<rect x="276" y="20" width="8" height="8" rx="2" fill="${theme.accent}"/>`
+      : '');
+
+  return wrapSvg({
+    width: W,
+    height: H,
+    title: `${config.name} — ${metric.label}`,
+    theme,
+    body,
+  });
+}
+
 export async function renderStreakCard(config, theme, data) {
   const W = 1280;
-  const H = 396;
-  const loop = config.animation?.loopSeconds ?? 12;
+  const H = 304;
   const streak = data.streak;
 
   const weeks = (data.calendar?.weeks ?? []).slice(-53);
@@ -612,10 +657,6 @@ export async function renderStreakCard(config, theme, data) {
   let lastMonth = -1;
   const monthLabels = [];
   const calRects = [];
-  const streakOverlay = [];
-
-  const longestDates = [...streak.longestSet].sort();
-  const longestIndexMap = new Map(longestDates.map((d, i) => [d, i]));
 
   weeks.forEach((week, wi) => {
     const days = week.contributionDays ?? [];
@@ -634,24 +675,22 @@ export async function renderStreakCard(config, theme, data) {
       const y = (gy0 + di * pitch).toFixed(1);
       const count = day.contributionCount ?? 0;
       const lvl = count <= 0 ? 0 : Math.min(4, Math.ceil((count / streak.maxCount) * 4));
-      const d = delayClass((wi / Math.max(1, weeks.length - 1)) * 0.55);
+      const isLongest = streak.longestSet.has(day.date);
 
-      calRects.push(
-        `<rect class="sq-pop ${d}" x="${x}" y="${y}" width="${sq}" height="${sq}" rx="3.5" fill="${theme.squares[lvl]}"/>`,
-      );
-
-      if (longestIndexMap.has(day.date)) {
-        const sIdx = longestIndexMap.get(day.date);
-        const sFrac = 0.58 + (sIdx / Math.max(1, longestDates.length - 1)) * 0.42;
-        streakOverlay.push(
-          `<rect class="sq-pop ${delayClass(sFrac)}" x="${(Number(x) - 0.6).toFixed(1)}" y="${(Number(y) - 0.6).toFixed(1)}" width="${sq + 1.2}" height="${sq + 1.2}" rx="3.5" fill="${theme.accentStrong}" stroke="${theme.text}" stroke-width="1.5"/>`,
+      if (isLongest) {
+        calRects.push(
+          `<rect x="${(Number(x) - 0.6).toFixed(1)}" y="${(Number(y) - 0.6).toFixed(1)}" width="${sq + 1.2}" height="${sq + 1.2}" rx="3.5" fill="${theme.accentStrong}" stroke="${theme.text}" stroke-width="1.5"/>`,
+        );
+      } else {
+        calRects.push(
+          `<rect x="${x}" y="${y}" width="${sq}" height="${sq}" rx="3.5" fill="${theme.squares[lvl]}"/>`,
         );
       }
     });
   });
 
   const legendX = gx0;
-  const legendY = gy0 + 7 * pitch + 20;
+  const legendY = gy0 + 7 * pitch + 24;
   const legendSquares = theme.squares
     .map(
       (col, idx) =>
@@ -659,77 +698,26 @@ export async function renderStreakCard(config, theme, data) {
     )
     .join('');
 
-  const curRange =
-    streak.currentStreak.count > 0
-      ? `${fmtDate(streak.currentStreak.startDate)} – ${fmtDate(streak.currentStreak.endDate)}`
-      : 'No active streak';
-  const longRange =
-    streak.longestStreak.count > 0
-      ? `${fmtDate(streak.longestStreak.startDate)} – ${fmtDate(streak.longestStreak.endDate)}`
-      : '—';
-  const totalRange = `${fmtDate(streak.firstDate)} – ${fmtDate(streak.lastDate)}`;
-
-  const statW = 382;
-  const statGap = 24;
-  const statX0 = Math.round((W - (3 * statW + 2 * statGap)) / 2);
-  const statY = 300;
-
-  const statBoxes = [
-    {
-      label: 'Total Contributions',
-      value: String(streak.totalContributions),
-      sub: totalRange,
-      color: theme.squares[3],
-    },
-    {
-      label: 'Current Streak',
-      value: `${streak.currentStreak.count} days`,
-      sub: curRange,
-      color: theme.squares[4],
-    },
-    {
-      label: 'Longest Streak',
-      value: `${streak.longestStreak.count} days`,
-      sub: longRange,
-      color: theme.accentStrong,
-    },
-  ]
-    .map((box, idx) => {
-      const x = statX0 + idx * (statW + statGap);
-      const d = delayClass(0.25 + idx * 0.2);
-      return (
-        `<g class="row-fade ${d}" transform="translate(${x},${statY})">` +
-        `<rect width="${statW}" height="72" rx="10" fill="${theme.squares[0]}" stroke="${theme.border}" stroke-width="1.2"/>` +
-        `<rect x="16" y="16" width="10" height="40" rx="3" fill="${box.color}"/>` +
-        `<text x="38" y="31" font-size="13.5" fill="${theme.secondary}">${escapeXml(box.label)}</text>` +
-        `<text x="38" y="56" font-size="22" font-weight="700" fill="${theme.text}">${escapeXml(box.value)}</text>` +
-        `<text x="${statW - 16}" y="54" text-anchor="end" font-size="12" fill="${theme.secondary}">${escapeXml(box.sub)}</text>` +
-        `</g>`
-      );
-    })
-    .join('');
-
   const body =
     `<rect x="36" y="28" width="14" height="14" rx="3" fill="${theme.accent}"/>` +
-    `<text x="60" y="41" font-size="19" font-weight="700" fill="${theme.text}">CONTRIBUTION STREAK</text>` +
+    `<text x="60" y="41" font-size="19" font-weight="700" fill="${theme.text}">CONTRIBUTION GRAPH</text>` +
     sampleBadge(theme, 1244, 41, data.isSample, `${weeks.length} weeks`) +
     `<line x1="36" y1="62" x2="1244" y2="62" stroke="${theme.border}" stroke-width="1"/>` +
+    `<g class="row-fade d0">` +
     monthLabels.join('') +
     calRects.join('') +
-    streakOverlay.join('') +
+    `</g>` +
     `<text x="${legendX}" y="${legendY}" font-size="13.5" fill="${theme.secondary}">Less</text>` +
     legendSquares +
     `<text x="${legendX + 156}" y="${legendY}" font-size="13.5" fill="${theme.secondary}">More</text>` +
     `<rect x="${legendX + 236}" y="${legendY - 12}" width="15" height="15" rx="3" fill="${theme.accentStrong}" stroke="${theme.text}" stroke-width="1.4"/>` +
-    `<text x="${legendX + 260}" y="${legendY}" font-size="13.5" fill="${theme.secondary}">Longest streak highlight</text>` +
-    statBoxes;
+    `<text x="${legendX + 260}" y="${legendY}" font-size="13.5" fill="${theme.secondary}">Longest streak (${streak.longestStreak.count} days)</text>`;
 
   return wrapSvg({
     width: W,
     height: H,
-    title: `${config.name} — Contribution Streak`,
+    title: `${config.name} — Contribution Graph`,
     theme,
-    loopSeconds: loop,
     body,
   });
 }

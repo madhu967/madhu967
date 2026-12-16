@@ -20,7 +20,14 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg" /><img alt="Ijji Madhu Venkat — Contribution Streak" src="profile/cards/streak-dark.svg" width="100%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-total-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-total-light.svg" /><img alt="Ijji Madhu Venkat — Total Contributions" src="profile/cards/contrib-total-dark.svg" width="23%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-commits-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-commits-light.svg" /><img alt="Ijji Madhu Venkat — Total Commits" src="profile/cards/contrib-commits-dark.svg" width="23%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-current-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-current-light.svg" /><img alt="Ijji Madhu Venkat — Current Streak" src="profile/cards/contrib-current-dark.svg" width="23%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-longest-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-longest-light.svg" /><img alt="Ijji Madhu Venkat — Longest Streak" src="profile/cards/contrib-longest-dark.svg" width="23%" /></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg" /><img alt="Ijji Madhu Venkat — Contribution Graph" src="profile/cards/streak-dark.svg" width="100%" /></picture>
 </p>
 
 <p align="center">
