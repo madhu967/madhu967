@@ -23,7 +23,7 @@
     <img alt="LeetCode link" src="profile/cards/link-3-dark.svg?v=2b3430b4" width="23%" />
   </picture></a>
   <a href="mailto:ijjimadhu@gmail.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg?v=0849a902" />
+    <source media="  (prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg?v=0849a902" />
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg?v=789b3a14" />
     <img alt="Email link" src="profile/cards/link-4-dark.svg?v=0849a902" width="23%" />
   </picture></a>
