@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   renderAboutCard,
+  renderExperienceCard,
   renderHeaderCard,
   renderLanguagesCard,
   renderLinkCard,
@@ -33,6 +34,7 @@ async function main() {
     const theme = getTheme(config, mode);
     jobs.push({ file: `header-${mode}.svg`, promise: renderHeaderCard(config, theme, portrait) });
     jobs.push({ file: `about-${mode}.svg`, promise: renderAboutCard(config, theme) });
+    jobs.push({ file: `experience-${mode}.svg`, promise: renderExperienceCard(config, theme) });
     jobs.push({ file: `stack-${mode}.svg`, promise: renderStackCard(config, theme) });
     jobs.push({ file: `stats-${mode}.svg`, promise: renderStatsCard(config, theme, data) });
     jobs.push({ file: `languages-${mode}.svg`, promise: renderLanguagesCard(config, theme, data) });

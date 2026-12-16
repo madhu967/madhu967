@@ -283,6 +283,81 @@ export async function renderAboutCard(config, theme) {
   });
 }
 
+export async function renderExperienceCard(config, theme) {
+  const W = 1280;
+  const items = config.experience ?? [];
+  const panelX = 36;
+  const panelW = W - 72;
+  const bulletMaxChars = 114;
+  const bulletLineH = 22;
+
+  let curY = 82;
+  const panelsMarkup = items
+    .map((exp, idx) => {
+      const wrappedBullets = (exp.bullets ?? []).map((b) => wrapText(b, bulletMaxChars, 3));
+      const totalBulletLines = wrappedBullets.reduce((sum, lines) => sum + lines.length, 0);
+      const bulletCount = wrappedBullets.length;
+      const panelH = 98 + totalBulletLines * bulletLineH + Math.max(0, bulletCount - 1) * 8 + 18;
+      const panelY = curY;
+      curY += panelH + 18;
+
+      const d = delayClass(idx * 0.35);
+      const accentBar = idx === 0 ? theme.accentStrong : theme.squares[3];
+
+      let bY = panelY + 98;
+      const bulletsXml = wrappedBullets
+        .map((lines, bi) => {
+          const bd = delayClass(Math.min(1, idx * 0.35 + 0.15 + bi * 0.14));
+          const dotY = bY - 10;
+          const textLines = lines
+            .map(
+              (line, li) =>
+                `<text x="${panelX + 52}" y="${bY + li * bulletLineH}" font-size="15" fill="${theme.text}">${escapeXml(line)}</text>`,
+            )
+            .join('');
+          bY += lines.length * bulletLineH + 8;
+          return (
+            `<g class="row-fade ${bd}">` +
+            `<rect x="${panelX + 30}" y="${dotY}" width="8" height="8" rx="2" fill="${accentBar}"/>` +
+            textLines +
+            `</g>`
+          );
+        })
+        .join('');
+
+      return (
+        `<g>` +
+        `<g class="row-fade ${d}">` +
+        `<rect x="${panelX}" y="${panelY}" width="${panelW}" height="${panelH}" rx="12" fill="${theme.squares[0]}" stroke="${theme.border}" stroke-width="1.2"/>` +
+        `<rect x="${panelX + 14}" y="${panelY + 18}" width="8" height="44" rx="2.5" fill="${accentBar}"/>` +
+        `<text x="${panelX + 34}" y="${panelY + 35}" font-size="19" font-weight="700" fill="${theme.text}">${escapeXml(exp.role)}</text>` +
+        `<text x="${panelX + panelW - 22}" y="${panelY + 34}" text-anchor="end" font-size="14.5" fill="${theme.secondary}">${escapeXml(exp.meta)}</text>` +
+        `<text x="${panelX + 34}" y="${panelY + 60}" font-size="16" font-weight="700" fill="${theme.accent}">${escapeXml(exp.company)}</text>` +
+        `<line x1="${panelX + 22}" y1="${panelY + 76}" x2="${panelX + panelW - 22}" y2="${panelY + 76}" stroke="${theme.border}" stroke-width="1"/>` +
+        `</g>` +
+        bulletsXml +
+        `</g>`
+      );
+    })
+    .join('');
+
+  const H = Math.max(220, curY + 14);
+  const body =
+    `<rect x="36" y="28" width="14" height="14" rx="3" fill="${theme.accent}"/>` +
+    `<text x="60" y="41" font-size="19" font-weight="700" fill="${theme.text}">INTERNSHIP EXPERIENCE</text>` +
+    `<text x="1244" y="41" text-anchor="end" font-size="14.5" fill="${theme.secondary}">${items.length} roles · Remote</text>` +
+    `<line x1="36" y1="62" x2="1244" y2="62" stroke="${theme.border}" stroke-width="1"/>` +
+    panelsMarkup;
+
+  return wrapSvg({
+    width: W,
+    height: H,
+    title: `${config.name} — Internship Experience`,
+    theme,
+    body,
+  });
+}
+
 export async function renderStackCard(config, theme) {
   const W = 1280;
   const items = config.stack ?? [];

@@ -38,6 +38,7 @@ export function buildReadme(config) {
   return [
     `<p align="center">\n  ${pictureTag('header', `${config.name} — Header`, '100%')}\n</p>`,
     `<p align="center">\n  ${pictureTag('about', `${config.name} — About git log`, '100%')}\n</p>`,
+    `<p align="center">\n  ${pictureTag('experience', `${config.name} — Internship Experience`, '100%')}\n</p>`,
     `<p align="center">\n  ${pictureTag('stack', `${config.name} — Tech Stack`, '100%')}\n</p>`,
     `<p align="center">\n  ${pictureTag('stats', `${config.name} — GitHub Stats`, '49%')}\n  ${pictureTag('languages', `${config.name} — Top Languages`, '49%')}\n</p>`,
     `<p align="center">\n  ${pictureTag('streak', `${config.name} — Contribution Streak`, '100%')}\n</p>`,

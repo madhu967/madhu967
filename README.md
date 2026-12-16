@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/experience-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/experience-light.svg" /><img alt="Ijji Madhu Venkat — Internship Experience" src="profile/cards/experience-dark.svg" width="100%" /></picture>
+</p>
+
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" /><img alt="Ijji Madhu Venkat — Tech Stack" src="profile/cards/stack-dark.svg" width="100%" /></picture>
 </p>
 
