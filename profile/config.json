@@ -18,11 +18,11 @@
       "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
     },
     "dark": {
-      "card": "#140A0B",
-      "border": "#2E1A1C",
+      "card": "#000000",
+      "border": "#262626",
       "text": "#FBF3EC",
       "secondary": "#A98F8B",
-      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+      "squares": ["#111111", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
     }
   },
   "about": [

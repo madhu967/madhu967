@@ -7,11 +7,11 @@ const DEFAULT_LIGHT = {
 };
 
 const DEFAULT_DARK = {
-  card: '#140A0B',
-  border: '#2E1A1C',
+  card: '#000000',
+  border: '#262626',
   text: '#FBF3EC',
   secondary: '#A98F8B',
-  squares: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
+  squares: ['#111111', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
 };
 
 function parseHex(hex) {
