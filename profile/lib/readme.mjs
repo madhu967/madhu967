@@ -37,6 +37,7 @@ export function buildReadme(config) {
 
   return [
     `<p align="center">\n  ${pictureTag('header', `${config.name} — Header`, '100%')}\n</p>`,
+    `<p align="center">\n  ${linkRow}\n</p>`,
     `<p align="center">\n  ${pictureTag('about', `${config.name} — About git log`, '100%')}\n</p>`,
     `<p align="center">\n  ${pictureTag('experience', `${config.name} — Internship Experience`, '100%')}\n</p>`,
     `<p align="center">\n  ${pictureTag('stack', `${config.name} — Tech Stack`, '100%')}\n</p>`,
@@ -45,7 +46,6 @@ export function buildReadme(config) {
     `<p align="center">\n  ${pictureTag('streak', `${config.name} — Contribution Graph`, '100%')}\n</p>`,
     `<p align="center">\n  ${pictureTag('projects-heading', `${config.name} — Featured Projects`, '100%')}\n</p>`,
     ...projectPairs,
-    `<p align="center">\n  ${linkRow}\n</p>`,
     '',
   ].join('\n\n');
 }
