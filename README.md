@@ -23,7 +23,7 @@
     <img alt="LeetCode link" src="profile/cards/link-3-dark.svg?v=2b3430b4" width="23%" />
   </picture></a>
   <a href="mailto:ijjimadhu@gmail.com"><picture>
-    <source media="  (prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg?v=0849a902" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg?v=0849a902" />
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg?v=789b3a14" />
     <img alt="Email link" src="profile/cards/link-4-dark.svg?v=0849a902" width="23%" />
   </picture></a>
@@ -55,9 +55,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=7eabded6" />
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg?v=892f3542" />
-    <img alt="Ijji Madhu Venkat — GitHub Stats" src="profile/cards/stats-dark.svg?v=7eabded6" width="49%" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=f301dd99" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg?v=b67f3582" />
+    <img alt="Ijji Madhu Venkat — GitHub Stats" src="profile/cards/stats-dark.svg?v=f301dd99" width="49%" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=f4866642" />
@@ -68,19 +68,19 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-total-dark.svg?v=3a2ecb6f" />
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-total-light.svg?v=bcdb19d1" />
-    <img alt="Ijji Madhu Venkat — Total Contributions" src="profile/cards/contrib-total-dark.svg?v=3a2ecb6f" width="23%" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-total-dark.svg?v=5c560a87" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-total-light.svg?v=da4ec9a5" />
+    <img alt="Ijji Madhu Venkat — Total Contributions" src="profile/cards/contrib-total-dark.svg?v=5c560a87" width="23%" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-commits-dark.svg?v=41aa775b" />
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-commits-light.svg?v=14bcd08e" />
-    <img alt="Ijji Madhu Venkat — Total Commits" src="profile/cards/contrib-commits-dark.svg?v=41aa775b" width="23%" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-commits-dark.svg?v=996abc5d" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-commits-light.svg?v=60a391cf" />
+    <img alt="Ijji Madhu Venkat — Total Commits" src="profile/cards/contrib-commits-dark.svg?v=996abc5d" width="23%" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-current-dark.svg?v=ca77dfb9" />
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-current-light.svg?v=76079d3f" />
-    <img alt="Ijji Madhu Venkat — Current Streak" src="profile/cards/contrib-current-dark.svg?v=ca77dfb9" width="23%" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-current-dark.svg?v=de001f4b" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-current-light.svg?v=ad258d8c" />
+    <img alt="Ijji Madhu Venkat — Current Streak" src="profile/cards/contrib-current-dark.svg?v=de001f4b" width="23%" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-longest-dark.svg?v=07e5bec0" />
@@ -91,9 +91,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=8a0d6231" />
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=86f30c07" />
-    <img alt="Ijji Madhu Venkat — Contribution Graph" src="profile/cards/streak-dark.svg?v=8a0d6231" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=a526f9d4" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=ac50af0e" />
+    <img alt="Ijji Madhu Venkat — Contribution Graph" src="profile/cards/streak-dark.svg?v=a526f9d4" width="100%" />
   </picture>
 </p>
 
