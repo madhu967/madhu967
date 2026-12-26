@@ -6,8 +6,6 @@
   </picture>
 </p>
 
-
-
 <p align="center">
   <a href="https://portfolio-ashen-rho-52.vercel.app/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg?v=fff45dbd" />
@@ -57,9 +55,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=68d21ba9" />
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg?v=f6133708" />
-    <img alt="Ijji Madhu Venkat — GitHub Stats" src="profile/cards/stats-dark.svg?v=68d21ba9" width="49%" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=d04bf3e8" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg?v=7b4b7204" />
+    <img alt="Ijji Madhu Venkat — GitHub Stats" src="profile/cards/stats-dark.svg?v=d04bf3e8" width="49%" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=8251fffd" />
@@ -70,19 +68,19 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-total-dark.svg?v=8b37da10" />
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-total-light.svg?v=dd07ec93" />
-    <img alt="Ijji Madhu Venkat — Total Contributions" src="profile/cards/contrib-total-dark.svg?v=8b37da10" width="23%" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-total-dark.svg?v=b73b56e2" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-total-light.svg?v=43df9054" />
+    <img alt="Ijji Madhu Venkat — Total Contributions" src="profile/cards/contrib-total-dark.svg?v=b73b56e2" width="23%" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-commits-dark.svg?v=5f3704f7" />
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-commits-light.svg?v=c4f09785" />
-    <img alt="Ijji Madhu Venkat — Total Commits" src="profile/cards/contrib-commits-dark.svg?v=5f3704f7" width="23%" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-commits-dark.svg?v=57f88d53" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-commits-light.svg?v=1addd06f" />
+    <img alt="Ijji Madhu Venkat — Total Commits" src="profile/cards/contrib-commits-dark.svg?v=57f88d53" width="23%" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-current-dark.svg?v=4562742d" />
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-current-light.svg?v=a3d86a67" />
-    <img alt="Ijji Madhu Venkat — Current Streak" src="profile/cards/contrib-current-dark.svg?v=4562742d" width="23%" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-current-dark.svg?v=23069e2f" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/contrib-current-light.svg?v=9efe40e6" />
+    <img alt="Ijji Madhu Venkat — Current Streak" src="profile/cards/contrib-current-dark.svg?v=23069e2f" width="23%" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contrib-longest-dark.svg?v=f9a6ad7d" />
@@ -93,9 +91,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=c83d5aeb" />
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=2950d4f9" />
-    <img alt="Ijji Madhu Venkat — Contribution Graph" src="profile/cards/streak-dark.svg?v=c83d5aeb" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=a5e73e6f" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=dab21d64" />
+    <img alt="Ijji Madhu Venkat — Contribution Graph" src="profile/cards/streak-dark.svg?v=a5e73e6f" width="100%" />
   </picture>
 </p>
 
